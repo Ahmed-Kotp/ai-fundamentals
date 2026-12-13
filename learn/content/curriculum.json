@@ -1,0 +1,82 @@
+{
+  "phases": [
+    {
+      "id": "p0",
+      "title": "Phase 0 · Foundations",
+      "subtitle": "How Python really works on your machine",
+      "lessons": [
+        { "id": "0-1", "num": "0.1", "title": "How Python runs your code", "file": "phase0/01-how-python-runs.md" },
+        { "id": "0-2", "num": "0.2", "title": "Terminal, paths & environment variables", "file": "phase0/02-terminal-paths-env.md" },
+        { "id": "0-3", "num": "0.3", "title": "Modules, imports & sys.path", "file": "phase0/03-modules-imports.md" },
+        { "id": "0-4", "num": "0.4", "title": "Virtual environments from the inside", "file": "phase0/04-virtual-environments.md" },
+        { "id": "0-5", "num": "0.5", "title": "pip, PyPI, wheels & dependencies", "file": "phase0/05-pip-packages.md" },
+        { "id": "0-6", "num": "0.6", "title": "The ML stack: what each library really is", "file": "phase0/06-ml-stack.md" },
+        { "id": "0-7", "num": "0.7", "title": "Jupyter notebooks & kernels", "file": "phase0/07-jupyter.md" },
+        { "id": "0-8", "num": "0.8", "title": "Git for ML projects", "file": "phase0/08-git-for-ml.md" },
+        { "id": "0-9", "num": "0.9", "title": "🏁 Phase 0 exam", "file": "phase0/09-exam.md" }
+      ]
+    },
+    {
+      "id": "p1",
+      "title": "Phase 1 · Python",
+      "subtitle": "Python for JS/TS developers → intermediate Python",
+      "lessons": [
+        { "id": "1-1", "num": "1.1", "title": "Values, types & operators (JS traps)" },
+        { "id": "1-2", "num": "1.2", "title": "Control flow & truthiness" },
+        { "id": "1-3", "num": "1.3", "title": "Lists, tuples, dicts, sets" },
+        { "id": "1-4", "num": "1.4", "title": "Functions & type hints" },
+        { "id": "1-5", "num": "1.5", "title": "Comprehensions & iteration" },
+        { "id": "1-6", "num": "1.6", "title": "Errors & exceptions" },
+        { "id": "1-7", "num": "1.7", "title": "Classes & dataclasses" },
+        { "id": "1-8", "num": "1.8", "title": "Files with pathlib, CLIs with argparse" },
+        { "id": "1-9", "num": "1.9", "title": "🏁 Phase 1 exam" }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Phase 2 · Data",
+      "subtitle": "NumPy, applied math & Pandas",
+      "lessons": [
+        { "id": "2-1", "num": "2.1", "title": "NumPy arrays & shapes" },
+        { "id": "2-2", "num": "2.2", "title": "Broadcasting, dot products & vectorization" },
+        { "id": "2-3", "num": "2.3", "title": "Gradients & loss minimization (applied)" },
+        { "id": "2-4", "num": "2.4", "title": "Pandas DataFrames" },
+        { "id": "2-5", "num": "2.5", "title": "Cleaning, groupby & joins" },
+        { "id": "2-6", "num": "2.6", "title": "Time series & rolling windows" },
+        { "id": "2-7", "num": "2.7", "title": "🏁 Phase 2 exam" }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Phase 3 · Machine learning",
+      "subtitle": "scikit-learn, splits, leakage, metrics",
+      "lessons": [
+        { "id": "3-1", "num": "3.1", "title": "The ML workflow & data splits" },
+        { "id": "3-2", "num": "3.2", "title": "Leakage & pipelines" },
+        { "id": "3-3", "num": "3.3", "title": "Metrics: ROC-AUC, PR-AUC, MAE, RMSE" },
+        { "id": "3-4", "num": "3.4", "title": "Baselines: linear models & gradient boosting" },
+        { "id": "3-5", "num": "3.5", "title": "🏁 Phase 3 exam" }
+      ]
+    },
+    {
+      "id": "p4",
+      "title": "Phase 4 · Neural networks",
+      "subtitle": "PyTorch from tensors to training loops",
+      "lessons": [
+        { "id": "4-1", "num": "4.1", "title": "Tensors & autograd" },
+        { "id": "4-2", "num": "4.2", "title": "Building an MLP" },
+        { "id": "4-3", "num": "4.3", "title": "The training loop, Adam & early stopping" },
+        { "id": "4-4", "num": "4.4", "title": "🏁 Phase 4 exam" }
+      ]
+    },
+    {
+      "id": "p5",
+      "title": "Projects",
+      "subtitle": "The two projects from the course PDF",
+      "lessons": [
+        { "id": "5-1", "num": "P1", "title": "Customer Churn & LTV pipeline" },
+        { "id": "5-2", "num": "P2", "title": "Sensor anomaly detector" }
+      ]
+    }
+  ]
+}

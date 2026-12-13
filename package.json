@@ -1,0 +1,8 @@
+{
+  "name": "route-ai",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix learn start",
+    "dev": "npm --prefix learn run dev"
+  }
+}

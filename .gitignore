@@ -1,0 +1,17 @@
+# Dependencies and build output
+node_modules/
+.next/
+
+# Python virtual environment (you create it in lesson 0.4) and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Personal work: your practice code, the course PDF, and your saved answers
+playground/
+*.pdf
+learn/progress/
+
+# OS / editor noise
+.DS_Store

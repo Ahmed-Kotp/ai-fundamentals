@@ -1,0 +1,12 @@
+{
+  // ---- Learning mode: no autocomplete in this project (Route-AI only) ----
+  // AI autocomplete (Cursor Tab) off for the languages you'll write here
+  "cursor.cpp.disabledLanguages": ["python", "jupyter", "shellscript", "markdown", "plaintext", "ignore"],
+  // grey "ghost text" inline suggestions off
+  "editor.inlineSuggest.enabled": false,
+  // the IntelliSense dropdown no longer pops up while you type (Ctrl+Space still opens it on purpose)
+  "editor.quickSuggestions": { "other": false, "comments": false, "strings": false },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.acceptSuggestionOnEnter": "off"
+}
